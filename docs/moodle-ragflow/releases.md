@@ -7,6 +7,13 @@ and later they evolve on their own SemVer lines.
 Each plugin's full history also lives in its own repository (the `## Changelog` section of its README) and
 on the [Moodle plugins directory](https://moodle.org/plugins) once published.
 
+## 0.7.3
+
+Released on 30 November 2026.
+
+Maintenance release of the **AI provider**, **Tutor block**, **Search block** and **Usage dashboard**: Moodle
+coding style, no functional or API change. The Helpdesk placement stays at 0.7.2.
+
 ## 0.7.2
 
 Released on 30 November 2026. Update all installed plugins of the suite together.
