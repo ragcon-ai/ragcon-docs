@@ -119,7 +119,7 @@ year's version.
 
 | Setting | Type | Default | Meaning |
 |---|---|---|---|
-| **Upload limit for Moodle knowledge bases** (`uploadlimit`) | select | `50` MB | Max size per document uploaded to a Moodle-managed KB (50 MB / 500 MB / Unlimited). The effective ceiling is the smaller of this and Moodle's own max upload size. |
+| **Upload limit for Moodle knowledge bases** (`uploadlimit`) | select | `50` MB | Max size per document uploaded to a Moodle-managed KB (50 MB / 500 MB). Only one upload runs at a time across the site. The effective ceiling is the smaller of this and Moodle's own max upload size. |
 | **Write log data** (`logtomoodle`) | checkbox | off | Write a concise usage/error entry (metrics only, no message content) to the Moodle standard log per request; independent of the RAGflow [dashboard](dashboard.md). |
 
 ### Per-instance block config (*Configure this RAGflow Tutor block*)
